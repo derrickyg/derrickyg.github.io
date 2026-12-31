@@ -4,224 +4,226 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Derrick Gan's Website</title>
-  <link rel="icon" type="image/x-icon" href="assets/img/portfolio/webicon.PNG">
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Derrick Gan · Data Science & Finance</title>
+  <meta name="description" content="Derrick Gan: Data Science and Business Administration (Finance) student at Northeastern University. Projects in sports analytics, finance, and software.">
+  <meta name="theme-color" content="#0e1726">
+  <link rel="canonical" href="https://derrickyg.github.io/">
+  <link rel="icon" type="image/png" href="assets/img/portfolio/webicon.PNG">
 
-  <!-- Favicons -->
-
+  <!-- Link previews (LinkedIn, iMessage, Slack, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://derrickyg.github.io/">
+  <meta property="og:title" content="Derrick Gan · Data Science & Finance">
+  <meta property="og:description" content="Northeastern Data Science & Finance student. Projects in sports analytics, finance, and software.">
+  <meta property="og:image" content="https://derrickyg.github.io/assets/img/portfolio/portback.JPEG">
+  <meta name="twitter:card" content="summary_large_image">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
+  <!-- Vendor CSS -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
-  <!-- Main CSS File -->
+  <!-- Main CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
 
+  <!-- Hero image starts downloading immediately -->
+  <link rel="preload" as="image" href="assets/img/portfolio/portback.JPEG">
 </head>
 
-<body class="index-page">
+<body>
 
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
+  <button class="header-toggle d-xl-none" type="button" aria-label="Open menu" aria-controls="header" aria-expanded="false">
+    <i class="bi bi-list"></i>
+  </button>
+
+  <header id="header" class="header">
 
     <div class="profile-img">
-      <img src="assets/img/portfolio/pfp.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="assets/img/portfolio/pfp.jpg" alt="Portrait of Derrick Gan" width="120" height="120">
     </div>
 
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+    <a href="#hero" class="logo">
       <h1 class="sitename">Derrick Gan</h1>
     </a>
+    <p class="tagline">Data Science &amp; Finance<br>Northeastern University</p>
 
-    <div class="social-links text-center">
-      <a href="mailto:gan.de@northeastern.edu" class="email"><i class="bi bi-envelope"></i></a>
-      <a href="https://www.linkedin.com/in/derrickygan/" class="linkedin"><i class="bi bi-linkedin"></i></a>
-  </div>
-    <nav id="navmenu" class="navmenu">
+    <div class="social-links">
+      <a href="mailto:gan.de@northeastern.edu" aria-label="Email"><i class="bi bi-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/derrickygan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/derrickyg" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu" aria-label="Sections">
       <ul>
         <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i>About</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i>Resume</a></li>
+        <li><a href="#portfolio"><i class="bi bi-grid navicon"></i>Portfolio</a></li>
       </ul>
     </nav>
-
   </header>
 
   <main class="main">
 
-    <section id="hero" class="hero section dark-background">
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <img src="assets/img/portfolio/portback.JPEG" alt="" width="2000" height="1333" fetchpriority="high">
 
-      <img src="assets/img/portfolio/portback.JPEG" alt="" data-aos="fade-in" class="">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container" data-aos="fade-up">
+        <p class="eyebrow">Boston, MA · Bay Area native</p>
         <h2>Derrick Gan</h2>
-        <p><span class="typed" data-typed-items="Student, Developer, Analyst, Athlete">Student</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p class="roles"><span class="typed" data-typed-items="Student, Developer, Analyst, Athlete">Student</span></p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn-accent">See my work <i class="bi bi-arrow-down-short"></i></a>
+          <a href="assets/resume/Derrick_Gan_Resume.pdf" class="btn-ghost" download>Download resume <i class="bi bi-download"></i></a>
+        </div>
       </div>
-
     </section>
 
-    <!-- About Section -->
+    <!-- About -->
     <section id="about" class="about section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <div class="container section-title" data-aos="fade-up">
-          <h2>About Me</h2>
-          <p>Hi! My name is Derrick Gan and I'm a 4th year at Northeastern University. I am currently a Bachelors of Science candidate in 
-            Data Science and Business Administration (Concentration in Finance) and a minor in Psychology. I'm from Foster City, California 
-            and have lived in the Bay Area for my whole life. In school, I'm involved with the TAMID Group where I work with startups
-            on developing software and data analysis solutions. I'm also involved on the Northeastern Men's Club Basketball team
-            where I play the guard  position. Outside of school I love to read, go to the gym, learn about investing, and explore Boston with friends.
-            My goal is to leverage my education and experience to pursue a career in data science, finance, consulting, or software development, where 
-            I can apply my passion, creativity, and curiosity to solve real-world problems and create value for society. I am always eager to learn new skills, 
-            technologies, and methodologies, and to challenge myself with diverse projects. I am committed to working with integrity, professionalism, and excellence, 
-            and to making a positive impact on the people and organizations I work with.</p>
+      <div class="container">
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-num">01</span>
+          <h2>About me</h2>
         </div>
-  
 
-        <div class="container" data-aos="fade-up" data-aos-delay="100">
-          <div class="row gy-4">
-              <div class="col-lg-4 d-flex justify-content-start">
-                  <div class="image-container">
-                      <img src="assets/img/portfolio/tamid.JPG" width="300px" class="img-fluid" title="TAMID recruitment event">
-                  </div>
-              </div>
-              <div class="col-lg-4 d-flex justify-content-center">
-                  <div class="image-container">
-                      <img src="assets/img/portfolio/clubball.JPEG" width="600px" height="800px" class="img-fluid" title="Team photo after a win against Tufts University">
-                  </div>
-              </div>
-              <div class="col-lg-4 d-flex justify-content-end">
-                  <div class="image-container">
-                      <img src="assets/img/portfolio/view.jpeg" width="300px" class="img-fluid" title="Morning view from my previous co-op at Bain Capital">
-                  </div>
-              </div>
-          </div>
+        <div class="about-text" data-aos="fade-up">
+          <p class="lead">Hi! I'm Derrick, a 4th year at Northeastern University studying Data Science and Business Administration (Finance concentration) with a minor in Psychology.</p>
+          <p>I'm from Foster City, California and have lived in the Bay Area my whole life. At school, I'm involved with the TAMID Group, where I work with startups on software and data analysis solutions, and I play guard on the Northeastern Men's Club Basketball team. Outside of school I love to read, go to the gym, learn about investing, and explore Boston with friends.</p>
+          <p>My goal is to pursue a career in data science, finance, consulting, or software development, where I can apply my passion, creativity, and curiosity to solve real-world problems and create value for society. I'm always eager to learn new skills, technologies, and methodologies, and to challenge myself with diverse projects. I'm committed to working with integrity, professionalism, and excellence, and to making a positive impact on the people and organizations I work with.</p>
+        </div>
+
+        <div class="row g-4 about-photos" data-aos="fade-up" data-aos-delay="100">
+          <figure class="col-md-4">
+            <img src="assets/img/portfolio/tamid.JPG" style="object-position: 50% 65%" alt="Derrick with TAMID members holding recruitment flyers in front of the Northeastern University sign" width="1050" height="1400" loading="lazy">
+            <figcaption>TAMID recruitment event</figcaption>
+          </figure>
+          <figure class="col-md-4">
+            <img src="assets/img/portfolio/clubball.JPEG" alt="Northeastern Men's Club Basketball team photo on the court" width="1400" height="933" loading="lazy">
+            <figcaption>Team photo after a win against Tufts</figcaption>
+          </figure>
+          <figure class="col-md-4">
+            <img src="assets/img/portfolio/view.jpeg" alt="Morning view over Boston's Back Bay from a high-rise office" width="1400" height="1050" loading="lazy">
+            <figcaption>Morning view from my co-op at Bain Capital</figcaption>
+          </figure>
+        </div>
       </div>
-      
-      
-
     </section>
-    <!-- /About Section -->
 
-    
-
-    <!-- /Resume Section -->
-    <section id="resume" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
+    <!-- Resume -->
+    <section id="resume" class="resume section alt-background">
+      <div class="container">
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-num">02</span>
           <h2>Resume</h2>
-          <p>* Last updated Jan 2026</p>
-      </div>
-  
-      <div class="container resume-pdf">
-          <embed src="assets/resume/Derrick_Gan_Resume.pdf" type="application/pdf" width="100%" height="500px">
-      </div>
-  
-  </section>
-  <!-- /Resume Section -->
-  
-  
+          <p class="section-sub">Last updated Jan 2026</p>
+        </div>
 
-    <!-- Portfolio Section -->
-<section id="portfolio" class="portfolio section light-background">
-
-  <!-- Section Title -->
-  <div class="container section-title" data-aos="fade-up">
-    <h2>Portfolio</h2>
-    <p>I have worked on a wide range of projects using languages like Python and SQL to explore my interests in the world of sports and finance.
-      Here are a couple of them below. I hope you find them as interesting and fun as I did while working on them!
-    </p>
-  </div>
-  <!-- End Section Title -->
-
-  <div class="container">
-    <div class="row">
-
-      <!-- NBA Study -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="project">
-          <h3>NBA Athlete Performance Study</h3>
-          <p>In this project, I chose to analyze the performance of athletes as they age over time in their athletic careers.
-             My main question was whether experience or youthfulness is the key to performance. This question is quite relevant
-             to the modern basketball scene, where new incoming talent is projected to grow and surpass the older and experienced
-             veterans of the sport. The data scope of this project spanned multiple seasons and athletes of the NBA, with data derived
-              from the NBA itself. It followed both athletes that have played for several seasons and those that have had a brief career.
-            </p>
-          <img src="assets/img/portfolio/NBA Project.PNG" alt="Project Preview" class="img-fluid">
-          <a href="https://github.khoury.northeastern.edu/derrickg/DS3000-Project" target="_blank" class="btn btn-primary">View on GitHub</a>
+        <div class="resume-card" data-aos="fade-up">
+          <div class="resume-actions">
+            <a href="assets/resume/Derrick_Gan_Resume.pdf" class="btn-accent" download>Download PDF <i class="bi bi-download"></i></a>
+            <a href="assets/resume/Derrick_Gan_Resume.pdf" class="btn-outline" target="_blank" rel="noopener">Open in new tab <i class="bi bi-box-arrow-up-right"></i></a>
+          </div>
+          <object class="resume-pdf" data="assets/resume/Derrick_Gan_Resume.pdf#view=FitH" type="application/pdf" aria-label="Derrick Gan's resume">
+            <p class="resume-fallback">Your browser can't show the PDF inline. Use the buttons above to download or open it.</p>
+          </object>
         </div>
       </div>
+    </section>
 
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio section">
+      <div class="container">
+        <div class="section-title" data-aos="fade-up">
+          <span class="section-num">03</span>
+          <h2>Portfolio</h2>
+          <p class="section-sub">I've worked on a wide range of projects using languages like Python and SQL to explore my interests in sports and finance. Here are a few of them. I hope you find them as interesting and fun as I did while working on them!</p>
+        </div>
 
-      <!-- Keybase -->
-      <div class="col-md-4" data-aos="fade-up">
-        <div class="project">
-          <h3>KeyBase</h3>
-          <p>Keybase allows different users to do different things in terms of updating account security, 
-            or searching for something that they would like to look for if they were one of our different users. 
-            In our original wireframes, we planned to edcuate others about the importance of having good account
-             security by linking our buttons to external websites, but we were not able to do this in our appsmith
-              for the sake of simplicity. As growing adults, we have more responsibilities and need to make sure
-               that we are able to update our information regularly in order to stay on top of things. I created 
-              this project to give myself an introduction to new technologies, as well as see how databases store 
-            and update information.</p>
-          <img src="assets/img/portfolio/keybase.jpg" alt = "Project Preview" class="img-fluid">
-          <a href="https://github.com/derrickyg/Keybase" target="_blank" class="btn btn-primary">View on GitHub</a>
+        <div class="row g-4">
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up">
+            <article class="project">
+              <div class="project-img"><img src="assets/img/portfolio/nba-project.jpg" alt="Chart from the NBA athlete performance study" width="1102" height="698" loading="lazy"></div>
+              <div class="project-body">
+                <h3>NBA Athlete Performance Study</h3>
+                <p>In this project, I chose to analyze the performance of athletes as they age over time in their athletic careers.
+                  My main question was whether experience or youthfulness is the key to performance. This question is quite relevant
+                  to the modern basketball scene, where new incoming talent is projected to grow and surpass the older and experienced
+                  veterans of the sport. The data scope of this project spanned multiple seasons and athletes of the NBA, with data derived
+                  from the NBA itself. It followed both athletes that have played for several seasons and those that have had a brief career.</p>
+                <a href="https://github.khoury.northeastern.edu/derrickg/DS3000-Project" target="_blank" rel="noopener" class="project-link"><i class="bi bi-github"></i> View on GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <article class="project">
+              <div class="project-img"><img src="assets/img/portfolio/keybase.jpg" alt="KeyBase app screenshot" width="600" height="400" loading="lazy"></div>
+              <div class="project-body">
+                <h3>KeyBase</h3>
+                <p>Keybase allows different users to do different things in terms of updating account security,
+                  or searching for something that they would like to look for if they were one of our different users.
+                  In our original wireframes, we planned to educate others about the importance of having good account
+                  security by linking our buttons to external websites, but we were not able to do this in our Appsmith
+                  for the sake of simplicity. As growing adults, we have more responsibilities and need to make sure
+                  that we are able to update our information regularly in order to stay on top of things. I created
+                  this project to give myself an introduction to new technologies, as well as see how databases store
+                  and update information.</p>
+                <a href="https://github.com/derrickyg/Keybase" target="_blank" rel="noopener" class="project-link"><i class="bi bi-github"></i> View on GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <article class="project">
+              <div class="project-img"><img src="assets/img/portfolio/sentiment.jpg" alt="Stock sentiment analysis results chart" width="1231" height="491" loading="lazy"></div>
+              <div class="project-body">
+                <h3>Stock Sentiment Analysis</h3>
+                <p>For the past few decades, the world has become increasingly connected through technology. Within it, social media has expanded
+                  beyond its message-sharing origins to become a prominent source of influence in many other spheres. Social media's potential
+                  to bear influential power over the financial markets was notably demonstrated during the Reddit-induced January 2021 GameStop
+                  and AMC share price fiascos, leading to the coining of the term “meme stock.” However, publicly traded companies are discussed
+                  all of the time on social media. Even when not on the scale of the GameStop and AMC situation, social media-induced decisions
+                  of buying, holding, and selling are entirely possible. The question I tried to answer was: How much power does social media really have over the
+                  stock market? How can something as regulated, technical, and concrete as the financial markets be influenced by something
+                  as simple as a social media post?</p>
+                <a href="https://github.com/derrickyg/Stock-Sentiment-Analysis" target="_blank" rel="noopener" class="project-link"><i class="bi bi-github"></i> View on GitHub</a>
+              </div>
+            </article>
+          </div>
+
         </div>
       </div>
+    </section>
 
-      <!-- Stock Sentiment Analysis -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="project">
-          <h3>Stock Sentiment Analysis</h3>
-          <p>For the past few decades, the world has become increasingly connected through technology. Within it, social media has expanded
-             beyond its message-sharing origins to become a prominent source of influence in many other spheres. Social media's potential
-             to bear influential power over the financial markets was notably demonstrated during the Reddit-induced January 2021 GameStop
-             and AMC share price fiascos, leading to the coining of the term “meme stock.” However, publicly traded companies are discussed
-             all of the time on social media. Even when not on the scale of the Gamestop and AMC situation, social media-induced decisions
-             of buying, holding, and selling are entirely possible. The question I tried to answer was: How much power does social media really have over the 
-             stock market? How can something as regulated, technical, and concrete as the financial markets be influenced by something 
-             as simple as a social media post?</p>
-          <img src="assets/img/portfolio/sentiment.PNG" alt="Project 3 Preview" class="img-fluid">
-          <a href="https://github.com/derrickyg/Stock-Sentiment-Analysis" target="_blank" class="btn btn-primary">View on GitHub</a>
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year">2026</span> Derrick Gan</p>
+        <div class="footer-links">
+          <a href="mailto:gan.de@northeastern.edu">Email</a>
+          <a href="https://www.linkedin.com/in/derrickygan/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/derrickyg" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
-    </div>
-  </div>
+    </footer>
 
-</section>
-<!-- /Portfolio Section -->
+  </main>
 
+  <a href="#hero" id="scroll-top" class="scroll-top" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <!-- Vendor JS -->
+  <script src="assets/vendor/aos/aos.js" defer></script>
+  <script src="assets/vendor/typed.js/typed.umd.js" defer></script>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <!-- Main JS -->
+  <script src="assets/js/main.js" defer></script>
 
 </body>
 
