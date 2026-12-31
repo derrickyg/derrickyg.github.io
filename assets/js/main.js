@@ -36,6 +36,11 @@
   const navLinks = [...document.querySelectorAll('.navmenu a')];
   function navScrollspy() {
     const position = window.scrollY + 200;
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    if (atBottom) {
+      navLinks.forEach((link, i) => link.classList.toggle('active', i === navLinks.length - 1));
+      return;
+    }
     navLinks.forEach(link => {
       const section = document.querySelector(link.hash);
       if (!section) return;
